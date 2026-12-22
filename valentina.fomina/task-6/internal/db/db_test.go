@@ -3,11 +3,12 @@ package db_test
 import (
 	"errors"
 	"testing"
-	"valentina.fomina/task-6/internal/db"
 
 	"github.com/DATA-DOG/go-sqlmock"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+
+	"valentina.fomina/task-6/internal/db"
 )
 
 var (
@@ -88,9 +89,11 @@ func TestGetNames(t *testing.T) {
 
 			if sc.anyErr {
 				require.Error(t, err)
+
 				if sc.wantErr != nil {
 					require.ErrorIs(t, err, sc.wantErr)
 				}
+
 				assert.Nil(t, got)
 			} else {
 				require.NoError(t, err)
@@ -174,9 +177,11 @@ func TestGetUniqueNames(t *testing.T) {
 
 			if sc.anyErr {
 				require.Error(t, err)
+
 				if sc.wantErr != nil {
 					require.ErrorIs(t, err, sc.wantErr)
 				}
+
 				assert.Nil(t, got)
 			} else {
 				require.NoError(t, err)
