@@ -1,6 +1,6 @@
 module valentina.fomina/task-6
 
-go 1.27.0
+go 1.22.7
 
 require github.com/mdlayher/wifi v0.10.0
 
