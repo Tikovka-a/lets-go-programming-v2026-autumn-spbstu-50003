@@ -5,14 +5,14 @@ import (
 	"fmt"
 	"net"
 	"testing"
-	"valentina.fomina/task-6/internal/wifi"
 
 	mdwifi "github.com/mdlayher/wifi"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-)
 
+	"valentina.fomina/task-6/internal/wifi"
+)
 
 var errDriverFailure = errors.New("wifi driver error")
 
